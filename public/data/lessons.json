@@ -1,0 +1,412 @@
+{
+  "prelim": [
+    {
+      "id": "lesson1",
+      "number": 1,
+      "title": "Introduction to Probability & Basic Concepts",
+      "sections": [
+        {
+          "id": "outcomes",
+          "title": "Learning Outcomes",
+          "type": "bullets",
+          "bullets": [
+            "Define and differentiate fundamental probability terminology",
+            "Apply the basic axioms and rules of probability",
+            "Construct and interpret appropriate probability models"
+          ]
+        },
+        {
+          "id": "resources",
+          "title": "Resources Needed",
+          "type": "bullets",
+          "bullets": [
+            "Calculator or Computing Devices",
+            "Whiteboard or Presentation Tools",
+            "Pen and Paper",
+            "Examples and Problems"
+          ]
+        },
+        {
+          "id": "pretest",
+          "title": "Pretest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "Probability is a measure of the likelihood that an event will occur, ranging from 0 to 1.", "answer": true },
+            { "statement": "A sample space includes only the outcomes that we want to occur in an experiment.", "answer": false },
+            { "statement": "The sum of probabilities of all possible outcomes in a sample space equals 1.", "answer": true },
+            { "statement": "An event is a single outcome in a probability experiment.", "answer": false },
+            { "statement": "Independent events are events where the occurrence of one event affects the probability of the other.", "answer": false },
+            { "statement": "Conditional probability is the probability of an event occurring given that another event has already occurred.", "answer": true },
+            { "statement": "The probability of an impossible event is 1.", "answer": false },
+            { "statement": "A fair die has six equally likely outcomes, each with a probability of 1/6.", "answer": true },
+            { "statement": "Mutually exclusive events can occur at the same time.", "answer": false },
+            { "statement": "The complement of an event A consists of all outcomes in the sample space that are in A.", "answer": false }
+          ]
+        },
+        {
+          "id": "discussion",
+          "title": "Lesson Discussion",
+          "type": "text",
+          "paragraphs": [
+            "Probability is a branch of mathematics that deals with uncertainty and the likelihood of events occurring. It provides a mathematical framework for quantifying the chance that something will happen. In real life, we encounter probability every day, from weather forecasts to medical diagnoses to financial decisions.",
+            "The probability of an event is expressed as a number between 0 and 1, where 0 means the event is impossible and 1 means the event is certain to occur. Probabilities can also be expressed as percentages (0% to 100%) or as fractions.",
+            "Several foundational concepts form the basis of probability theory: Experiment (a process that produces an outcome), Sample Space (the set of all possible outcomes), Event (a subset of the sample space), and Outcome (a single result of an experiment).",
+            "There are three main approaches to calculating probability: Classical Probability (based on equally likely outcomes, P(A) = favorable / total), Empirical Probability (based on observed data), and Subjective Probability (based on personal judgment).",
+            "Probability is the mathematical language we use to quantify uncertainty. At its most basic level, probability is a ratio. For any experiment where outcomes are equally likely: P(A) = Number of favorable outcomes / Total number of possible outcomes. The result always falls within 0 to 1, where 0 means impossible, 0.5 means equally likely, and 1 means certain."
+          ]
+        },
+        {
+          "id": "keyterms-discussion",
+          "title": "Key Terms",
+          "type": "keyterms",
+          "terms": [
+            { "term": "Sample Space (S)", "def": "The set of all possible outcomes that can result from a probability experiment." },
+            { "term": "Event", "def": "A subset of the sample space consisting of one or more outcomes. Usually denoted by capital letters (A, B, C, etc.)." },
+            { "term": "Outcome", "def": "A single result or observation in an experiment. The building block of a sample space." },
+            { "term": "Mutually Exclusive Events", "def": "Two or more events that cannot occur at the same time. If one event occurs, the other cannot." },
+            { "term": "Independent Events", "def": "Events where the occurrence of one event does not affect the probability of another event occurring." },
+            { "term": "Dependent Events", "def": "Events where the occurrence of one event affects the probability of another event occurring." },
+            { "term": "Conditional Probability", "def": "The probability of an event occurring given that another event has already occurred, denoted as P(A|B)." },
+            { "term": "Complement of an Event", "def": "All outcomes in the sample space that are NOT in the event. Denoted as A' or A^c. P(A) + P(A') = 1." },
+            { "term": "Union of Events (A \u222a B)", "def": "The set of all outcomes that belong to event A or event B or both." },
+            { "term": "Intersection of Events (A \u2229 B)", "def": "The set of outcomes that belong to both event A and event B." }
+          ]
+        },
+        {
+          "id": "examples",
+          "title": "Examples",
+          "type": "text",
+          "paragraphs": [
+            "Example 1: Rolling a Fair Die \u2014 What is the probability of rolling an even number on a fair six-sided die? Sample Space: S = {1, 2, 3, 4, 5, 6}. Event (even): A = {2, 4, 6}. P(even) = 3/6 = 1/2 = 0.5 = 50%.",
+            "Example 2: Drawing from a Deck of Cards \u2014 What is the probability of drawing a red card from a standard deck of 52? Sample Space: All 52 cards. Event: 26 red cards (13 hearts + 13 diamonds). P(red) = 26/52 = 1/2 = 0.5 = 50%."
+          ]
+        },
+        {
+          "id": "why-matters",
+          "title": "Why Does This Matter?",
+          "type": "text",
+          "paragraphs": [
+            "Understanding these concepts is the gateway to Statistics and Data Science. Whether you are calculating the risk of a financial investment, determining the efficacy of a new medical treatment, or training an AI model to predict weather patterns, you are utilizing these fundamental principles. By mastering the sample space and the logic of events, you gain the ability to parse noise from signal in an unpredictable world."
+          ]
+        },
+        {
+          "id": "summary",
+          "title": "Summary",
+          "type": "text",
+          "paragraphs": [
+            "Probability measures the likelihood of an event occurring on a scale from 0 (impossible) to 1 (certain). The sample space is the complete set of all possible outcomes in an experiment. Classical probability is calculated as the ratio of favorable outcomes to total possible outcomes. Events can be classified as independent or dependent, mutually exclusive, and have complements.",
+            "There are three approaches to probability: classical (theoretical), empirical (experimental), and subjective (personal judgment). The basic concepts of probability are built upon the foundational idea of an 'experiment,' which is any procedure that can be infinitely repeated and has a well-defined set of possible results.",
+            "Key terminology includes 'sample space,' which encompasses every possible outcome of an experiment, and 'events,' which are specific subsets of that sample space. The principles of probability explore how different events interact through rules such as addition and multiplication."
+          ]
+        },
+        {
+          "id": "keyterms-final",
+          "title": "Key Terms",
+          "type": "bullets",
+          "bullets": ["Sample Space", "Event", "Outcome", "Mutually Exclusive Events", "Independent Events", "Dependent Events"]
+        },
+        {
+          "id": "posttest",
+          "title": "Posttest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "The probability of an event must be expressed as a decimal number between 0 and 1.", "answer": false },
+            { "statement": "In a sample space, the sum of the probabilities of all possible outcomes equals 1.", "answer": true },
+            { "statement": "If event A is impossible, then P(A) = 0.", "answer": true },
+            { "statement": "Two mutually exclusive events cannot occur together in a single trial of an experiment.", "answer": true },
+            { "statement": "The probability of an event A occurring is calculated as the number of outcomes in A divided by the sample space.", "answer": true },
+            { "statement": "If two events are independent, then P(A and B) = P(A) \u00d7 P(B).", "answer": true },
+            { "statement": "Conditional probability requires knowledge about the occurrence of a previous event.", "answer": true },
+            { "statement": "The complement of event A includes all outcomes in the sample space that are not in event A.", "answer": true },
+            { "statement": "Empirical probability is based entirely on theoretical calculations rather than experimental data.", "answer": false },
+            { "statement": "The union of events A and B includes outcomes that belong to A, B, or both.", "answer": true }
+          ]
+        },
+        {
+          "id": "references",
+          "title": "References",
+          "type": "references",
+          "refs": [
+            { "author": "Devore, J. L.", "title": "Probability and statistics for engineering and the sciences (10th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Larson, R., & Farber, B.", "title": "Elementary statistics: Picturing the world (7th ed.)", "publisher": "Pearson Education" },
+            { "author": "Ross, S. M.", "title": "A first course in probability (11th ed.)", "publisher": "Pearson Education" },
+            { "author": "Triola, M. F.", "title": "Elementary statistics (14th ed.)", "publisher": "Pearson Education" },
+            { "author": "Walpole, R. E., Myers, R. H., Myers, S. L., & Ye, K.", "title": "Probability and statistics for engineers and scientists (10th ed.)", "publisher": "Pearson Education" },
+            { "author": "Anderson, D. R., Sweeney, D. J., Williams, T. A., & Freeman, J.", "title": "Statistics for business and economics (14th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Hastie, T., Tibshirani, R., & James, G.", "title": "An introduction to statistical learning (2nd ed.)", "publisher": "Springer" },
+            { "author": "Milton, J. S., & Arnold, J. C.", "title": "Introduction to probability and statistics: Principles and applications for engineering and the computing sciences (5th ed.)", "publisher": "McGraw-Hill" },
+            { "author": "Sheldon, R. M.", "title": "Introduction to probability models (12th ed.)", "publisher": "Academic Press" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson2",
+      "number": 2,
+      "title": "Counting Principles and Combinatorics",
+      "sections": [
+        {
+          "id": "outcomes",
+          "title": "Learning Outcomes",
+          "type": "bullets",
+          "bullets": [
+            "Apply the fundamental counting principle to determine the number of possible outcomes",
+            "Differentiate between permutations and combinations to solve arrangement problems"
+          ]
+        },
+        {
+          "id": "resources",
+          "title": "Resources Needed",
+          "type": "bullets",
+          "bullets": [
+            "Calculator or Computing Devices",
+            "Whiteboard or Presentation Tools",
+            "Pen and Paper",
+            "Examples and Problems"
+          ]
+        },
+        {
+          "id": "pretest",
+          "title": "Pretest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "The Fundamental Counting Principle states that if one event can occur in m ways and a second event in n ways, then both events can occur in m + n ways.", "answer": false },
+            { "statement": "A permutation is an arrangement of objects where the order matters.", "answer": true },
+            { "statement": "A combination is an arrangement of objects where the order does not matter.", "answer": true },
+            { "statement": "The factorial of 5, written as 5!, equals 120.", "answer": true },
+            { "statement": "P(n,r) is always greater than or equal to C(n,r) for any non-negative integers n and r where r \u2264 n.", "answer": true },
+            { "statement": "The number of ways to arrange 3 distinct objects is 3!.", "answer": true },
+            { "statement": "Zero factorial (0!) is undefined in mathematics.", "answer": false },
+            { "statement": "C(5,2) and C(5,3) have different values.", "answer": false },
+            { "statement": "The Binomial Theorem uses combinations to expand (x + y)^n.", "answer": true },
+            { "statement": "If you must choose 5 items from 10 items, and the order of selection matters, you would use combinations.", "answer": false }
+          ]
+        },
+        {
+          "id": "discussion",
+          "title": "Lesson Discussion",
+          "type": "text",
+          "paragraphs": [
+            "Combinatorics is the branch of mathematics concerned with counting, arranging, and selecting objects. It answers fundamental questions such as: 'How many ways can we arrange these items?' or 'How many ways can we select a subset?' These questions appear everywhere \u2014 from probability and statistics to computer science, cryptography, and genetics.",
+            "The foundation of combinatorics rests on the Fundamental Counting Principle, which provides a systematic way to count outcomes in multi-stage experiments.",
+            "The Fundamental Counting Principle (also called the Multiplication Principle) states: If one event can occur in m ways and a second event can occur in n ways, then both events can occur in m \u00d7 n ways. This principle extends to any number of sequential events.",
+            "Key observation: We use multiplication when events happen in sequence, not addition. Addition is used only when counting mutually exclusive outcomes.",
+            "Factorial notation is crucial in combinatorics. n! = n \u00d7 (n-1) \u00d7 (n-2) \u00d7 ... \u00d7 2 \u00d7 1. Special cases: 0! = 1, 1! = 1, 5! = 120, 10! = 3,628,800.",
+            "A permutation is an arrangement of objects in a specific order. P(n,r) = n! / (n-r)!. When r = n, P(n,n) = n!. Use permutations when order matters, items are distinct, and selection is without replacement.",
+            "A combination is a selection of objects where order does not matter. C(n,r) = n! / [r!(n-r)!]. Important properties: C(n,0) = 1, C(n,n) = 1, C(n,r) = C(n,n-r), C(n,r) \u2264 P(n,r).",
+            "The Binomial Theorem expands (x + y)^n = \u03a3 C(n,r) x^(n-r) y^r. Binomial coefficients appear in Pascal's Triangle, where each entry is the sum of the two entries above it. Row n contains C(n,0) through C(n,n)."
+          ]
+        },
+        {
+          "id": "keyterms-discussion",
+          "title": "Key Terms",
+          "type": "keyterms",
+          "terms": [
+            { "term": "Fundamental Counting Principle", "def": "If one event can occur in m ways and a second independent event can occur in n ways, then both events can occur in m \u00d7 n ways. Extends to any number of sequential events." },
+            { "term": "Factorial", "def": "The product of all positive integers from 1 to n. n! = n \u00d7 (n-1) \u00d7 (n-2) \u00d7 ... \u00d7 2 \u00d7 1. Special case: 0! = 1." },
+            { "term": "Permutation", "def": "An arrangement of objects where order matters. P(n,r) = n! / (n-r)!" },
+            { "term": "Combination", "def": "A selection of objects where order does not matter. C(n,r) = n! / [r!(n-r)!]." },
+            { "term": "Binomial Coefficient", "def": "Another name for a combination. The coefficient C(n,r) in the expansion of (x + y)^n, also written as (n choose r)." },
+            { "term": "Binomial Theorem", "def": "The formula for expanding (x + y)^n = \u03a3 C(n,r) x^(n-r) y^r." },
+            { "term": "Pascal's Triangle", "def": "A triangular array of binomial coefficients where each entry is the sum of the two entries above it." },
+            { "term": "Distinguishable Objects", "def": "Objects that are different from one another and can be told apart." }
+          ]
+        },
+        {
+          "id": "examples",
+          "title": "Examples",
+          "type": "text",
+          "paragraphs": [
+            "Example 1: A committee must select a President, Vice-President, and Treasurer from 8 members. By FCP: 8 \u00d7 7 \u00d7 6 = 336 ways. By permutation: P(8,3) = 8! / 5! = 336.",
+            "Example 2: A team of 5 players must be chosen from 12 athletes. Since order does not matter: C(12,5) = 12! / (5! \u00d7 7!) = (12 \u00d7 11 \u00d7 10 \u00d7 9 \u00d7 8) / (5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7 1) = 792 ways."
+          ]
+        },
+        {
+          "id": "summary",
+          "title": "Summary",
+          "type": "text",
+          "paragraphs": [
+            "Counting principles and combinatorics provide the mathematical foundation for solving problems involving arrangements, selections, and probability. The Fundamental Counting Principle forms the basis: when events occur in sequence, multiply the number of ways each event can occur.",
+            "Permutations apply when order matters (P(n,r) = n! / (n-r)!). Combinations apply when order is irrelevant (C(n,r) = n! / [r!(n-r)!]). Permutations can be computed from combinations: P(n,r) = r! \u00d7 C(n,r).",
+            "Applications of combinatorics extend to probability, computer science, algorithm analysis, and coding. The Binomial Theorem and Pascal's Triangle encode profound mathematical relationships."
+          ]
+        },
+        {
+          "id": "keyterms-final",
+          "title": "Key Terms",
+          "type": "bullets",
+          "bullets": ["Fundamental Counting Principles", "Factorial", "Permutation", "Combination", "Binomial Coefficient", "Binomial Theorem"]
+        },
+        {
+          "id": "posttest",
+          "title": "Posttest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "The Fundamental Counting Principle applies only to two sequential events.", "answer": false },
+            { "statement": "For any positive integer n, n! = n \u00d7 (n-1)!.", "answer": true },
+            { "statement": "P(n,r) = C(n,r) \u00d7 r! for all valid values of n and r.", "answer": true },
+            { "statement": "Selecting 3 items from 10 without order is calculated using P(10,3).", "answer": false },
+            { "statement": "The number of ways to arrange the letters in the word BOOK is 4!.", "answer": false },
+            { "statement": "In Pascal's Triangle, each row sums to 2^n where n is the row number.", "answer": true },
+            { "statement": "C(n,r) is undefined when r > n.", "answer": true },
+            { "statement": "The expansion of (x + y)^3 using the Binomial Theorem has 3 terms.", "answer": false },
+            { "statement": "If we select items with replacement, the number of ways changes.", "answer": true },
+            { "statement": "The number of ways to arrange n distinct objects in a circle is (n-1)!.", "answer": true }
+          ]
+        },
+        {
+          "id": "references",
+          "title": "References",
+          "type": "references",
+          "refs": [
+            { "author": "Anderson, D. R., Sweeney, D. J., Williams, T. A., & Freeman, J.", "title": "Statistics for business and economics (14th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Devore, J. L.", "title": "Probability and statistics for engineering and the sciences (10th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Grimaldi, R. P., & Ramakrishnan, S.", "title": "A handbook of combinatorial and discrete structures (2nd ed.)", "publisher": "Springer" },
+            { "author": "Larson, R., & Farber, B.", "title": "Elementary statistics: Picturing the world (7th ed.)", "publisher": "Pearson Education" },
+            { "author": "Lobb, D., & Norton, A.", "title": "Combinatorial mathematics and discrete structures", "publisher": "Academic Press" },
+            { "author": "Ross, S. M.", "title": "A first course in probability (11th ed.)", "publisher": "Pearson Education" },
+            { "author": "Stanley, R. P.", "title": "Enumerative combinatorics (3rd ed.)", "publisher": "Cambridge University Press" },
+            { "author": "Triola, M. F.", "title": "Elementary statistics (14th ed.)", "publisher": "Pearson Education" },
+            { "author": "Walpole, R. E., Myers, R. H., Myers, S. L., & Ye, K.", "title": "Probability and statistics for engineers and scientists (10th ed.)", "publisher": "Pearson Education" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson3",
+      "number": 3,
+      "title": "Probability Rules & Conditional Probability",
+      "sections": [
+        {
+          "id": "outcomes",
+          "title": "Learning Outcomes",
+          "type": "bullets",
+          "bullets": [
+            "Calculate probabilities using addition and multiplication rules",
+            "Apply conditional probability and Bayes' Theorem to solve dependent event problems"
+          ]
+        },
+        {
+          "id": "resources",
+          "title": "Resources Needed",
+          "type": "bullets",
+          "bullets": [
+            "Calculator or Computing Devices",
+            "Whiteboard or Presentation Tools",
+            "Pen and Paper",
+            "Examples and Problems"
+          ]
+        },
+        {
+          "id": "pretest",
+          "title": "Pretest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "The Addition Rule of Probability states that P(A or B) = P(A) + P(B) for any two events A and B.", "answer": false },
+            { "statement": "Conditional probability P(A|B) is the probability of event A occurring given that event B has already occurred.", "answer": true },
+            { "statement": "For independent events A and B, P(A and B) = P(A) \u00d7 P(B).", "answer": true },
+            { "statement": "The complement rule states that P(A') = 1 - P(A), where A' is the complement of event A.", "answer": true },
+            { "statement": "If events A and B are independent, then P(A|B) = P(A).", "answer": true },
+            { "statement": "Bayes' Theorem is used to calculate the probability of a cause given an observed effect.", "answer": true },
+            { "statement": "The probability of mutually exclusive events occurring together is zero.", "answer": true },
+            { "statement": "For any two events A and B, P(A and B) \u2264 P(A).", "answer": true },
+            { "statement": "The Law of Total Probability partitions the sample space into mutually exclusive events.", "answer": true },
+            { "statement": "If P(A|B) \u2260 P(A), then events A and B are dependent.", "answer": true }
+          ]
+        },
+        {
+          "id": "discussion",
+          "title": "Lesson Discussion",
+          "type": "text",
+          "paragraphs": [
+            "Probability rules form the foundation of probabilistic reasoning and statistical inference. These rules allow us to calculate the probabilities of complex events based on the probabilities of simpler events.",
+            "The core probability rules include the complement rule, addition rule, and multiplication rule. Each serves a specific purpose: the complement rule handles negation, the addition rule combines probabilities of related events, and the multiplication rule calculates joint probabilities.",
+            "The Complement Rule: P(A') = 1 - P(A), and equivalently, P(A) = 1 - P(A'). This follows directly from the fact that A and A' partition the sample space.",
+            "The Addition Rule: P(A or B) = P(A) + P(B) - P(A and B). We subtract the intersection to correct for double-counting outcomes in both A and B. For mutually exclusive events, P(A and B) = 0, so P(A or B) = P(A) + P(B).",
+            "The Multiplication Rule: P(A and B) = P(A) \u00d7 P(B|A) = P(B) \u00d7 P(A|B). For independent events, this simplifies to P(A and B) = P(A) \u00d7 P(B).",
+            "Conditional probability is the probability of one event occurring given that another event has already occurred: P(A|B) = P(A and B) / P(B), where P(B) > 0. If P(A|B) = P(A), then events A and B are independent.",
+            "Two events are independent if P(A and B) = P(A) \u00d7 P(B). Equivalently, A and B are independent if P(A|B) = P(A) and P(B|A) = P(B).",
+            "Bayes' Theorem: P(B|A) = P(A|B) \u00d7 P(B) / P(A). It is used extensively in medical diagnosis, spam filtering, disease screening, and machine learning. P(B) is the prior probability, P(A|B) is the likelihood, and P(B|A) is the posterior probability.",
+            "The Law of Total Probability: If events B\u2081, B\u2082, ..., B\u2099 partition the sample space, then P(A) = \u03a3 P(A|B\u1d62) \u00d7 P(B\u1d62)."
+          ]
+        },
+        {
+          "id": "keyterms-discussion",
+          "title": "Key Terms",
+          "type": "keyterms",
+          "terms": [
+            { "term": "Complement Rule", "def": "P(A') = 1 - P(A), where A' is the complement of event A. Since every outcome is either in A or in A', their probabilities sum to 1." },
+            { "term": "Addition Rule", "def": "P(A or B) = P(A) + P(B) - P(A and B). The subtraction corrects for double-counting outcomes in both A and B." },
+            { "term": "Multiplication Rule", "def": "P(A and B) = P(A) \u00d7 P(B|A). For independent events, simplifies to P(A and B) = P(A) \u00d7 P(B)." },
+            { "term": "Conditional Probability", "def": "P(A|B) is the probability of event A given that event B has occurred. P(A|B) = P(A and B) / P(B)." },
+            { "term": "Bayes' Theorem", "def": "P(B|A) = P(A|B) \u00d7 P(B) / P(A). Used to update probabilities based on evidence." },
+            { "term": "Prior Probability", "def": "P(B) in Bayes' Theorem; the probability before considering new evidence." },
+            { "term": "Posterior Probability", "def": "P(B|A) in Bayes' Theorem; the updated probability after considering new evidence." },
+            { "term": "Law of Total Probability", "def": "If events B\u2081, B\u2082, ..., B\u2099 partition the sample space, then P(A) = \u03a3 P(A|B\u1d62) \u00d7 P(B\u1d62)." },
+            { "term": "Joint Probability", "def": "The probability of two or more events occurring together, denoted P(A and B). Also called intersection probability." }
+          ]
+        },
+        {
+          "id": "examples",
+          "title": "Examples",
+          "type": "text",
+          "paragraphs": [
+            "Example 1 \u2014 Bayes' Theorem: A medical test for a rare disease has 95% accuracy (sensitivity). Disease affects 0.1% of population. False positive rate is 10%. P(Disease|Positive) = ? P(D) = 0.001, P(P|D) = 0.95, P(P|\u00acD) = 0.10. P(P) = (0.95 \u00d7 0.001) + (0.10 \u00d7 0.999) = 0.10085. P(D|P) = (0.95 \u00d7 0.001) / 0.10085 \u2248 0.0094 or about 0.94%. Despite a positive test, only ~0.94% chance of actually having the disease because it is so rare.",
+            "Example 2 \u2014 Addition and Multiplication Rules: A quality control inspector examines two products independently. P(A passes) = 0.90, P(B passes) = 0.85. P(at least one passes) = ? Using complement: P(both fail) = 0.10 \u00d7 0.15 = 0.015, so P(at least one passes) = 1 - 0.015 = 0.985. Using addition: P(A or B) = 0.90 + 0.85 - (0.90 \u00d7 0.85) = 0.985."
+          ]
+        },
+        {
+          "id": "summary",
+          "title": "Summary",
+          "type": "text",
+          "paragraphs": [
+            "Probability rules form a coherent mathematical system for reasoning about uncertainty. The complement rule handles negation, the addition rule manages probabilities of combined events while avoiding double-counting, and the multiplication rule captures how events relate sequentially.",
+            "Conditional probability allows us to incorporate information about other events, restricting our attention to relevant portions of the sample space. Independence means that knowing about one event tells us nothing about another. Dependence means events are linked, and learning about one updates our beliefs about the other.",
+            "Bayes' Theorem provides the mechanism for updating beliefs based on evidence, transforming subjective prior probabilities into objective posterior probabilities informed by data. The Law of Total Probability facilitates calculation of complex event probabilities by leveraging structure in the sample space."
+          ]
+        },
+        {
+          "id": "keyterms-final",
+          "title": "Key Terms",
+          "type": "bullets",
+          "bullets": ["Complement Rule", "Addition Rule", "Multiplication Rule", "Conditional Probability", "Bayes' Theorem", "Prior Probability"]
+        },
+        {
+          "id": "posttest",
+          "title": "Posttest",
+          "type": "quiz",
+          "quiz": [
+            { "statement": "For mutually exclusive events A and B, P(A or B) = P(A) + P(B) - P(A and B).", "answer": false },
+            { "statement": "Conditional probability can only be used when events are independent.", "answer": false },
+            { "statement": "In Bayes' Theorem, the prior probability is the probability before considering new evidence.", "answer": true },
+            { "statement": "If A and B are independent, then P(A|B) = P(A) and P(B|A) = P(B).", "answer": true },
+            { "statement": "The Law of Total Probability requires the partition events to be independent.", "answer": false },
+            { "statement": "P(A and B and C) for three independent events equals P(A) \u00d7 P(B) \u00d7 P(C).", "answer": true },
+            { "statement": "The complement of 'at least one' is 'none'.", "answer": true },
+            { "statement": "P(A|B) + P(A'|B) must equal 1.", "answer": true },
+            { "statement": "If P(A|B) = 0, then events A and B are mutually exclusive.", "answer": true },
+            { "statement": "Bayes' Theorem is only applicable in medical diagnosis problems.", "answer": false }
+          ]
+        },
+        {
+          "id": "references",
+          "title": "References",
+          "type": "references",
+          "refs": [
+            { "author": "Anderson, D. R., Sweeney, D. J., Williams, T. A., & Freeman, J.", "title": "Statistics for business and economics (14th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Devore, J. L.", "title": "Probability and statistics for engineering and the sciences (10th ed.)", "publisher": "Cengage Learning" },
+            { "author": "Larson, R., & Farber, B.", "title": "Elementary statistics: Picturing the world (7th ed.)", "publisher": "Pearson Education" },
+            { "author": "Ross, S. M.", "title": "A first course in probability (11th ed.)", "publisher": "Pearson Education" },
+            { "author": "Sheldon, R. M.", "title": "Introduction to probability models (12th ed.)", "publisher": "Academic Press" },
+            { "author": "Triola, M. F.", "title": "Elementary statistics (14th ed.)", "publisher": "Pearson Education" },
+            { "author": "Walpole, R. E., Myers, R. H., Myers, S. L., & Ye, K.", "title": "Probability and statistics for engineers and scientists (10th ed.)", "publisher": "Pearson Education" },
+            { "author": "Hastie, T., Tibshirani, R., & James, G.", "title": "An introduction to statistical learning (2nd ed.)", "publisher": "Springer" },
+            { "author": "De Finetti, B.", "title": "Theory of probability (Vol. 1, 3rd ed.)", "publisher": "John Wiley & Sons" }
+          ]
+        }
+      ]
+    }
+  ],
+  "midterm": [],
+  "finals": []
+}
